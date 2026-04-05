@@ -47,7 +47,7 @@ gem "pdf-reader", "~> 2.12"
 gem "csv"
 
 # Импорт лидов: Excel/CSV (см. docs/product/PRD.md Phase 2, FR-L-06)
-gem "roo", "~> 2.10"
+gem "roo", "~> 3.0"
 
 group :development, :test do
   # Загрузка `.env` в корне (OLLAMA_HOST и др.); не коммитить секреты — см. `.gitignore`
